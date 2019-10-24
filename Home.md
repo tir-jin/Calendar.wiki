@@ -11,9 +11,9 @@
 
 2. 전체 진행률 : 25%
 
-3. 개발 범위
-  사용자가 일정(제목,내용,날짜)을 조회가 가능하고 등록, 수정, 삭제가 가능한 프로그램 만들기
-  개발 프로그램 - jdk, eclipse, apache-tomcat (version 8.5.35), mysql(version 8.0.13)
+3. 개발 범위  
+사용자가 일정(제목,내용,날짜)을 조회가 가능하고 등록, 수정, 삭제가 가능한 프로그램 만들기  
+개발 프로그램 - jdk, eclipse, apache-tomcat (version 8.5.35), mysql(version 8.0.13)
 
 
 4. 개발 내용
