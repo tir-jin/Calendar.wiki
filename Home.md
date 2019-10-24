@@ -1,8 +1,8 @@
 벤치마킹 개요
 -------------
+### 네이버의 캘린더나 구글의 캘린더 처럼 일정을 관리하는 프로그램을 만들기
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile6.uf.tistory.com%2Fimage%2F991861485C7B37D30C38A9)
 사진 (네이버 캘린더 사진) 출처 - https://blogger.pe.kr/700  
-네이버의 캘린더나 구글의 캘린더 처럼 일정을 관리하는 프로그램을 만들기
 
 목차
 -------------
